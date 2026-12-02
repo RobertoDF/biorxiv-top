@@ -16,7 +16,7 @@ interaction (month tabs, rank-history side panel) is browser-only on that projec
 - "Timeframe" mode: From / To selectors over complete months (current month excluded); `timeframes` holds one block per from ≤ to pair, rank histories live in `histories[doi]`.
 - Default mode "By month": opens on the last complete month; a year selector filters the month chips. Rows show score, reads/day vs. typical, and days online.
 - Clicking a paper shows its monthly rank among all tracked preprints by that month's score (log-scale chart + table).
-- Aesthetic: editorial, warm paper background, Fraunces headings + Inter body, bioRxiv red accent,
+- Aesthetic: editorial, warm paper background, Space Grotesk throughout, bioRxiv red accent,
   dark-mode aware. No UnoCSS/Iconify; styles are authored inline.
 
 ## Use the supplied Studio integration
