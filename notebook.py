@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10,<3.15"
-# dependencies = ["marimo-studio==0.2.3"]
+# dependencies = ["marimo-studio==0.2.3", "marimo-export==0.1.0"]
 #
 # [tool.marimo-studio]
 # default = "infographic"

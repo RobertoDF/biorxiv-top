@@ -31,5 +31,5 @@ Only new (v1) preprints posted in the last 6 months are tracked, so older papers
 git fetch origin data && git show FETCH_HEAD:usage.json > data/usage.json   # current data
 python scrape.py --months 3 --limit 150          # quick sample; omit --limit for a full refresh (~1.5 h)
 uvx --with "marimo-studio[deno]" marimo edit notebook.py --sandbox --watch   # edit notebook + view
-uvx --with marimo-studio==0.2.3 marimo-studio view export infographic --target notebook.py --runtime zero-python --output site
+uvx --with marimo-studio==0.2.3 --with marimo-export==0.1.0 marimo-studio view export infographic --target notebook.py --runtime zero-python --output site
 ```

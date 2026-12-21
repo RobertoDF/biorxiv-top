@@ -108,7 +108,7 @@ jobs:
           git -c user.name="github-actions[bot]" -c user.email="41898283+github-actions[bot]@users.noreply.github.com" commit -qm "Update usage data"
           git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data
       - name: Export marimo Studio infographic
-        run: uvx --with marimo-studio==0.2.3 marimo-studio view export infographic --target notebook.py --runtime zero-python --output site
+        run: uvx --with marimo-studio==0.2.3 --with marimo-export==0.1.0 marimo-studio view export infographic --target notebook.py --runtime zero-python --output site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
